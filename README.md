@@ -136,14 +136,15 @@ These are areas I intend to address as the project develops.
 
 ## 6. Future Development
 
-I plan to develop the project gradually.
+There are several areas I would like to explore as the project develops.
 
-| Version | Planned work |
-|---|---|
-| v0.3 | Improve matching and donor battery protection. |
-| v0.4 | Explore AI for predicting charging demand and improving matching. |
-| v0.5 | Examine location privacy, fairness, accessibility and user consent. |
-| v1.0 | Develop a more complete and documented research prototype. |
+- Improve the matching process so that it can handle multiple charging requests more effectively.
+- Account for charging duration and the time available for users to meet.
+- Explore how AI could help predict charging demand and improve donor-recipient matching.
+- Examine ways to protect users' location information and ensure fair access to the system.
+- Investigate the practical requirements for transferring energy between compatible mobile devices.
+
+These are proposed areas of development. They have not yet been implemented.
 
 The longer-term goal is to investigate whether a shared mobile charging system could be practical, accessible and safe for everyday users.
 
