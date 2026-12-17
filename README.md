@@ -14,7 +14,7 @@ This is the problem behind the Peer-to-Peer Mobile Energy Sharing Network (P2P-M
 
 The idea is to develop a platform that connects people who need emergency phone charging with nearby individuals who are willing and able to share some of their battery power.
 
-Rather than requiring everyone to carry a separate power bank, the proposed system would help people find potential charging partners nearby.
+Rather than requiring everyone to carry a separate power bank, the proposed system would help people find nearby people with compatible charging devices.
 
 I started this project to explore whether such a system could work, what would be required to make it practical, and what challenges might arise when people share energy with one another.
 
@@ -170,8 +170,8 @@ I am particularly interested in the relationship between technology, fundamental
 ### Clone the repository
 
 ```bash
-git clone https://github.com/AwuraSafo/p2p-battery-sharing-concept.git
-cd p2p-battery-sharing-concept
+git clone https://github.com/AwuraSafo/p2p-mobile-energy-sharing-network.git
+cd p2p-mobile-energy-sharing-network
 ```
 
 ### Install the required libraries
