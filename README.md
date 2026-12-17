@@ -18,7 +18,7 @@ Because this script uses synthetic assumptions rather than live field data, seve
 - **Urban Spatial Routing:** How do street layouts, pedestrian barriers, and multi-floor indoor environments affect real-world donor-recipient meetup times compared to straight-line radius estimates?
 - **Data Governance and User Trust:** What legal liability standards, data-minimization rules, and automated cut-off protocols are required so strangers feel safe connecting devices without exposing personal data?
 - **Behavioral Incentives and Circular Policy:** What micro-incentives (such as campus green credits or telecom loyalty points) encourage sustained sharing, and how can municipal e-waste frameworks support decentralized energy sharing?
--  **Hybrid Peer & Micro-Host Models:** How would extending peer-to-peer matching to include trusted local transit kiosks and campus shops lending charged portable battery packs change supply reliability, deposit rules, and commercial liability?
+-  **Hybrid Kiosk & Peer Lending:** What changes when local transit kiosks and campus shops also lend out charged battery packs alongside commuters, especially around deposits and responsibility for lost or damaged packs?
 
 ## Prototype Diagnostic Output
 
